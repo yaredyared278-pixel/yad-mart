@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yad Mart</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #F8FAFC;
+        margin: 0;
+        padding: 16px;
+        color: #0F172A;
+    }
+    h1 {
+        color: #FF7A00;
+        text-align: center;
+    }
+    .product {
+        background: white;
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+        box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+    }
+    .product-name {
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .price {
+        margin: 6px 0;
+        color: #334155;
+    }
+    button {
+        background: #FF7A00;
+        border: none;
+        color: white;
+        padding: 10px 14px;
+        border-radius: 8px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+    button:active {
+        opacity: 0.9;
+    }
+</style>
+</head>
+<body>
+
+<h1>🛒 Yad Mart</h1>
+
+<div class="product">
+    <div class="product-name">Shoes</div>
+    <div class="price">1500 ETB</div>
+    <button onclick="alert('Shoes added to cart')">Add to Cart</button>
+</div>
+
+<div class="product">
+    <div class="product-name">T-Shirt</div>
+    <div class="price">800 ETB</div>
+    <button onclick="alert('T-Shirt added to cart')">Add to Cart</button>
+</div>
+
+<div class="product">
+    <div class="product-name">Cap</div>
+    <div class="price">400 ETB</div>
+    <button onclick="alert('Cap added to cart')">Add to Cart</button>
+</div>
+
+</body>
+</html>
